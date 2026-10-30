@@ -8,7 +8,7 @@ deterministic code decides.
   1.22 s median reply and stopped for 15/15 interruptions on real calls. [Demo (5 min)](https://www.youtube.com/watch?v=UO8bbi6Go_w)
 - **[Engram](https://github.com/mohammed-usmani/engram)** — one shared memory for Claude, ChatGPT and other assistants over MCP.
 - **[StockResearchAgent](https://github.com/mohammed-usmani/StockResearchAgent)** — Python computes the score; the LLM only interprets it, with every source cited.
-- **At work (closed-source):** the AI layer of NetworkChains, a live sales platform.
+- **At work (closed-source):** the AI layer of Garage Connect, a live sales platform.
   Write-ups for it, Luca and the FS Preparation Agent at **[mohammedusmani.me](https://www.mohammedusmani.me)**
 
 Python · LangGraph · LiveKit · MCP · FastAPI · Postgres/pgvector · Next.js · LoRA/PEFT · llama.cpp
