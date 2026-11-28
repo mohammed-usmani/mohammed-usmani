@@ -22,4 +22,4 @@ I build AI systems that run in production: voice agents, multi-agent pipelines, 
 
 **Stack:** Python · FastAPI · LangGraph · LiveKit · MCP · Postgres/pgvector · Qdrant · vLLM · LoRA/GRPO · llama.cpp · TypeScript · Next.js · Go · Spring Boot
 
-[![Mohammed Usmani: production output and contribution history](https://www.mohammedusmani.com/api/card?v=2)](https://www.mohammedusmani.com)
+[![Mohammed Usmani: production output and contribution history](https://www.mohammedusmani.com/api/card?v=3)](https://www.mohammedusmani.com)
