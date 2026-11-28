@@ -9,10 +9,10 @@ deterministic code decides.
 - **[Engram](https://github.com/mohammed-usmani/engram)** — one shared memory for Claude, ChatGPT and other assistants over MCP.
 - **[StockResearchAgent](https://github.com/mohammed-usmani/StockResearchAgent)** — Python computes the score; the LLM only interprets it, with every source cited.
 - **At work (closed-source):** the AI layer of Garage Connect, a live sales platform.
-  Write-ups for it, Luca and the FS Preparation Agent at **[mohammedusmani.me](https://www.mohammedusmani.me)**
+  Write-ups for it, Luca and the FS Preparation Agent at **[mohammedusmani.com](https://www.mohammedusmani.com)**
 
 Python · LangGraph · LiveKit · MCP · FastAPI · Postgres/pgvector · Next.js · LoRA/PEFT · llama.cpp
 
-📧 mohammedusmani2005@gmail.com · [LinkedIn](https://linkedin.com/in/mohammed-usmani) · [Resume](https://www.mohammedusmani.me/resume)
+📧 mohammedusmani2005@gmail.com · [LinkedIn](https://linkedin.com/in/mohammed-usmani) · [Resume](https://www.mohammedusmani.com/resume)
 
-![Mohammed Usmani — production output and contribution history](https://www.mohammedusmani.me/api/card)
+![Mohammed Usmani — production output and contribution history](https://www.mohammedusmani.com/api/card)
